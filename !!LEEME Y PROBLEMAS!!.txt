@@ -1,0 +1,23 @@
+﻿En este documento te voy a enseñar lo que necesitas para que tu computadora funcione correctamente con este sistema y obtengas los mayores beneficios posibles.
+
+=== Primer paso | Instalar drivers - controladores ===
+
+Los drivers son necesarios para que tus componentes funcionen correctamente y den el mejor rendimiento. Se utilizan para que la computadora se comunique con la PC de manera eficiente.
+Para instalar los controladores, requieres de conexión a Internet. Si tu dispositivo actualmente no cuenta con lo mencionado o no está funcionando correctamente, te recomiendo utilizar un celular para obtener Internet. 
+Para hacerlo, necesitas conectar el teléfono a la PC y activar el método de "Conexión a Internet a la PC", si el mismo lo permite. (Si lo necesitas, puedes buscar información en Internet para tu dispositivo).
+Luego de tener conexión a Internet, puedes utilizar la carpeta "Drivers" que se encuentra en esta carpeta. Allí hay utilidades que te ayudarán a instalar los mejores controladores para tu computadora. 
+Mi recomendación es que utilices los programas "Driver Booster" y "Driver Identifier" para obtener los mejores resultados.
+Principalmente, te recomiendo instalar el controlador de video para obtener mayor resolución en la pantalla y que los juegos no tengan fallas.
+
+=== Segundo paso | Instalar navegadores ===
+
+Los navegadores son los programas que utilizas para buscar en Internet; es reconocido principalmente como "Google". 
+La tienda es una aplicación moderna de Windows que se utiliza para instalar aplicaciones de manera más sencilla y exclusiva.
+Para obtener los navegadores, puedes usar la carpeta "Navegadores". Allí se encuentran algunos de los más reconocidos mundialmente. 
+Es muy fácil de instalar; simplemente le das doble clic a cualquiera de ellos y se instalará automáticamente.
+
+=== Último paso | Recomendaciones extras ===
+
+Principalmente, nos gustaría recomendarte que no utilices antivirus. Sonará algo raro, pero hoy en día no valen tanto la pena como hace años, 
+por el surgimiento de páginas online como VirusTotal para analizar archivos sin necesidad de tener algún antivirus descargado, o Tria.ge, que analiza el ejecutable desde la raíz para ver su comportamiento. 
+Queda entre tu decisión si usarlo o no.
